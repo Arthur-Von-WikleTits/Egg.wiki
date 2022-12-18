@@ -1,1 +1,1 @@
-Welcome to Egg
+Egg
