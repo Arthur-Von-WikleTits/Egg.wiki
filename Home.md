@@ -1,1 +1,1 @@
-Welcome to the Egg wiki!
+Welcome to Egg
